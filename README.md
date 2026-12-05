@@ -1,17 +1,44 @@
-<div align="center">
-  <a href="https://linkedin.com/in/túlio-g-2a5042364/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tulio.gomes@ctec.ufal.br"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
-  <br><br>
-</div>
+<!-- Rascunho do README de perfil (repositório rayterion/rayterion). Copiar tudo abaixo desta linha para o README.md. Trocar os [colchetes]. -->
 
----
+# Hi, I'm Túlio 👋
 
-## About Me
+**I turn scattered data (websites, PDFs, spreadsheets, APIs) into clean spreadsheets, dashboards and reports that update themselves.**
 
-Software engineer building solutions and using mathematical models with great reasoning for the best impact.
-Currently pursuing a civil engineering degree.
+Engineering student in Maceió, Brazil (UTC−3) · fluent in English · Python, SQL, TypeScript
 
-Status: creating VMs using cloud-init and contributing to the repository.
+## What I can do for you
+
+| Service | You get |
+|---|---|
+| Web scraping & data extraction | Clean CSV / Excel / Google Sheet + the script |
+| Data cleaning & PDF to Excel | Merged, deduplicated, standardized data with a quality summary |
+| Spreadsheet automation | A Google Sheet or Excel file that refreshes on a schedule |
+| Dashboards | Looker Studio or Power BI, connected to live data |
+
+Every delivery includes the data, the script, a README, a quality summary (rows, missing values, duplicates) and a short video walkthrough.
+
+## Case studies
+
+| Project | Result |
+|---|---|
+| [Case 1: SEC EDGAR → auto-updating Excel] | coming soon |
+| [Case 2: daily price/listing tracker with change history] | coming soon |
+| [Case 3: Northeast Brazil energy dashboard (ONS open data)] | coming soon |
+
+## Other work
+
+- [**sec_edgar_api**](https://github.com/rayterion/sec_edgar_api): read-only SEC EDGAR client for Node.js, with docs site and CI
+- [**numerical-methods**](https://github.com/rayterion/numerical-methods): numerical methods implemented by hand in Python, with interactive GUIs
+- [**landing-coaster-software**](https://github.com/rayterion/landing-coaster-software): construction cost-vs-actual tracker (SaaS prototype)
+- [**Modeler**](https://github.com/rayterion/Modeler): 3D CAD modeller in C++ with CI and unit tests
+
+## Tech
+
+Python · pandas · httpx · Playwright · DuckDB · SQL · Excel / Google Sheets · Looker Studio · Power BI · GitHub Actions · TypeScript · C++
+
+## Contact
+
+tulio.cfgomes@gmail.com
 
 ## 🐍 Contribution Graph
 
